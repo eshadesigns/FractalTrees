@@ -1,7 +1,7 @@
 from turtle import *
 
 # setup
-tracer(0, 0)
+tracer(0, 0) # creates image instantly --> skips over animation
 bgcolor("black")
 pencolor("green")
 hideturtle()
